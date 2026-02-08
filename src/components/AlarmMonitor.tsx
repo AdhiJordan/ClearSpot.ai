@@ -64,6 +64,7 @@ const AlarmMonitor: React.FC = () => {
           borderRadius: "8px",
           marginBottom: "20px",
           textAlign: "center",
+          color: "#000",
         }}
       >
         <strong style={{ fontSize: "16px" }}>
@@ -73,7 +74,7 @@ const AlarmMonitor: React.FC = () => {
         <small>Alarms: {localAlarms.length}</small>
       </div>
 
-      <h2 style={{ textAlign: "center", color: "#333", marginBottom: "20px" }}>
+      <h2 style={{ textAlign: "center", color: "#fff", marginBottom: "20px" }}>
         🚨 Real-time Factory Alarms
       </h2>
 
